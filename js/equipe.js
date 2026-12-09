@@ -4,31 +4,36 @@ const equipe = [
         nome: "Luisa Martins",
         funcao: "Líder e desenvolvedora Front-end auxiliar",
         descricao: "Responsável pelo desenvolvimento das páginas.",
-        foto: "../img/fotoEU.jpeg"
+        foto: "../img/fotoEU.jpeg",
+        github: "https://github.com/luisamartinsf14"
     },
     {
         nome: "Gabriel Sartori",
         funcao: "Desenvolvedor Back-end",
         descricao: "Responsável pela lógica do projeto.",
-        foto: "../img/fotoBIEL.jpeg"
+        foto: "../img/fotoBIEL.jpeg",
+        github: "https://github.com/gabrielsgsmartins-spec"
     },
     {
         nome: "Paulo Bertaglia",
         funcao: "Desenvolvedor Front-end",
         descricao: "Responsável pelo Front-end do projeto.",
-        foto: "../img/fotoPAULO.jpeg"
+        foto: "../img/fotoPAULO.jpeg",
+        github: "https://github.com/Paulinho2103"
     },
     {
         nome: "Julia Garcia",
         funcao: "Designer",
         descricao: "Responsável pelo design do projeto.",
-        foto: "../img/fotoJULIA.jpeg"
+        foto: "../img/fotoJULIA.jpeg",
+        github: "https://github.com/juugarcia2019"
     },
     {
         nome: "Victor",
         funcao: "Desenvolvedor Back-end auxiliar",
         descricao: "Responsável pelo desenvolvimento do projeto.",
-        foto: "../img/fotoVICTOR.jpeg"
+        foto: "../img/fotoVICTOR.jpeg",
+        github: "https://github.com/victorsantos001-rgb"
     }
 ];
 
@@ -48,6 +53,16 @@ for (let integrante of equipe) {
     card.querySelector(".foto").src = integrante.foto;
 
     card.querySelector(".foto").alt = integrante.nome;
+
+    const botao = card.querySelector(".meu-botao");
+
+    if (integrante.github) {
+        botao.addEventListener("click", function() {
+            window.location.href = integrante.github;
+        });
+    } else {
+        botao.style.display = "none";
+    }
 
     cards.appendChild(card);
 }
