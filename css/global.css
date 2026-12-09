@@ -117,6 +117,30 @@ header a:focus-visible {
 
 /* ---------- 5. CARTAS ---------- */
 
+.intro-agua,
+.intro-eletrico,
+.intro-planta,
+.intro-fogo,
+.intro-terra {
+    padding: 90px 16px 20px;
+
+    border: 2px solid var(--tinta);
+    border-radius: var(--raio);
+
+    background-color: rgb(113, 141, 176, .8);
+    color: var(--texto-suave);
+
+    margin-bottom: 40px;
+}
+
+.intro-agua { background-color: rgb(113, 141, 176, .8); }
+.intro-eletrico { background-color: rgb(242, 225, 94); }
+.intro-planta { background-color: rgb(113, 176, 124); }
+.intro-fogo { background-color: rgb(252, 62, 33); }
+.intro-terra { background-color: rgb(107, 36, 10); }
+
+
+
 /* Grade: 3 colunas no computador, 2 no tablet, 1 no celular */
 .cards {
     display: grid;
