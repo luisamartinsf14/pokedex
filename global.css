@@ -304,3 +304,146 @@ footer p {
     * { transition: none !important; }
     .card:hover { transform: none; }
 }
+
+
+/* ---------- 8. CARDS DA EQUIPE ---------- */
+
+.equipe {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 36px 20px 24px;
+}
+
+.equipe h2 {
+    margin: 0 0 28px;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 900;
+}
+
+.equipe h2::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 6px;
+    margin-top: 8px;
+    border-radius: 3px;
+    background-color: var(--vermelho);
+}
+
+/* Organização dos integrantes */
+
+.cards-equipe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* Card individual */
+
+.card-equipe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 18px;
+
+    text-align: center;
+    color: var(--tinta);
+    background-color: #fff;
+
+    border: 8px solid var(--amarelo);
+    border-radius: var(--raio);
+
+    box-shadow:
+        0 0 0 2px var(--tinta),
+        0 10px 18px -8px rgba(29, 36, 51, 0.55);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Foto do integrante */
+
+.card-equipe .foto {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 14px;
+
+    object-fit: cover;
+
+    border: 4px solid var(--vermelho);
+    border-radius: 50%;
+
+    background-color: var(--fundo);
+}
+
+/* Nome */
+
+.card-equipe .nome {
+    margin: 5px 0;
+    font-size: 1.2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+/* Função */
+
+.card-equipe .funcao {
+    width: 100%;
+    margin: 8px 0;
+    padding: 7px;
+
+    font-size: 0.9rem;
+    font-weight: 900;
+
+    color: var(--tinta);
+    background-color: var(--amarelo);
+
+    border-radius: 8px;
+}
+
+/* Descrição */
+
+.card-equipe .descricao {
+    margin: 8px 0 0;
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+}
+
+/* Efeito ao passar o mouse */
+
+@media (hover: hover) {
+    .card-equipe:hover {
+        transform: translateY(-6px) rotate(-0.8deg);
+
+        box-shadow:
+            0 0 0 2px var(--tinta),
+            0 18px 24px -10px rgba(29, 36, 51, 0.6);
+    }
+}
+
+/* Responsividade */
+
+@media (max-width: 900px) {
+    .cards-equipe {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards-equipe {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card-equipe {
+        transition: none;
+    }
+
+    .card-equipe:hover {
+        transform: none;
+    }
+}
