@@ -360,7 +360,7 @@ footer p {
     border-radius: 50%;
 
     background-color: var(--fundo);
-    transition: transform 0.35s ease, box-shadow 0.2s ease;
+    transition: transform 1s ease, box-shadow 0.2s ease;
 }
 
 /* Nome */
@@ -408,7 +408,7 @@ footer p {
     }
 
     .card-equipe .foto:hover {
-        transform: scale(1.08);
+        transform: scale(1.08) rotate(-720deg);
         box-shadow:
             0 0 0 1px var(--tinta),
             0 10px 18px -8px rgba(29, 36, 51, 0.55);
