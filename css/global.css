@@ -9,6 +9,7 @@
     --tinta: #1d2433;
     --fundo: #e6edf5;
     --texto-suave: #52607a;
+    --texto-fogo-terra: #e6edf5;
     --raio: 14px;
 }
 
@@ -136,8 +137,14 @@ header a:focus-visible {
 .intro-agua { background-color: rgb(113, 141, 176, .8); }
 .intro-eletrico { background-color: rgb(242, 225, 94); }
 .intro-planta { background-color: rgb(113, 176, 124); }
-.intro-fogo { background-color: rgb(252, 62, 33); }
-.intro-terra { background-color: rgb(107, 36, 10); }
+.intro-fogo { 
+    background-color: rgb(252, 62, 33);
+    color: var(--texto-fogo-terra)
+}
+.intro-terra { 
+    background-color: rgb(107, 36, 10);
+    color: var(--texto-fogo-terra)
+}
 
 
 
