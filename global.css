@@ -344,7 +344,7 @@ footer p {
         0 0 0 2px var(--tinta),
         0 10px 18px -8px rgba(29, 36, 51, 0.55);
 
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.35s ease, box-shadow 0.2s ease;
 }
 
 /* Foto do integrante */
@@ -360,6 +360,7 @@ footer p {
     border-radius: 50%;
 
     background-color: var(--fundo);
+    transition: transform 0.35s ease, box-shadow 0.2s ease;
 }
 
 /* Nome */
@@ -385,6 +386,7 @@ footer p {
     background-color: var(--amarelo);
 
     border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.2s ease;
 }
 
 /* Descrição */
@@ -399,11 +401,24 @@ footer p {
 
 @media (hover: hover) {
     .card-equipe:hover {
-        transform: translateY(-6px) rotate(-0.8deg);
-
+        transform: translateY(-3px) rotate(-0.3deg);
         box-shadow:
             0 0 0 2px var(--tinta),
             0 18px 24px -10px rgba(29, 36, 51, 0.6);
+    }
+
+    .card-equipe .foto:hover {
+        transform: scale(1.08);
+        box-shadow:
+            0 0 0 1px var(--tinta),
+            0 10px 18px -8px rgba(29, 36, 51, 0.55);
+    }
+
+    .card-equipe .funcao:hover {
+        transform: scale(1.01);
+        box-shadow:
+            0 0 0 2px var(--tinta),
+            0 10px 18px -8px rgba(29, 36, 51, 0.55);
     }
 }
 
