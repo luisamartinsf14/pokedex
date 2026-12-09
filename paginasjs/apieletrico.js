@@ -61,6 +61,6 @@ async function carregarCardsPorTipo(tipo) {
 }
 
 // Carrega os Pokémon de elétrico
-carregarCardsPorTipo("eletric");
+carregarCardsPorTipo("electric");
 
 //developers
