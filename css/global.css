@@ -169,7 +169,7 @@ header a:focus-visible {
     box-shadow:
         0 0 0 2px var(--tinta),
         0 10px 18px -8px rgba(29, 36, 51, 0.55);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 1s ease, box-shadow 0.2s ease;
 }
 
 /* Por padrão, tudo dentro da carta ocupa a linha inteira */
@@ -230,7 +230,7 @@ header a:focus-visible {
 /* Efeito ao passar o mouse (só em telas com mouse) */
 @media (hover: hover) {
     .card:hover {
-        transform: translateY(-6px) rotate(-0.8deg);
+        transform: translateY(-6px) rotate(-1800deg);
         box-shadow:
             0 0 0 2px var(--tinta),
             0 18px 24px -10px rgba(29, 36, 51, 0.6);
