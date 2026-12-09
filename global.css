@@ -1,17 +1,3 @@
-/* ==========================================================
-   PokéCards TCG — global.css (versão intermediária)
-
-   Ideia do visual: cada Pokémon é uma carta de verdade, com
-   moldura amarela, nome e HP no topo, imagem numa "janelinha"
-   e a cor do corpo da carta vindo do tipo do Pokémon.
-
-   Organização do arquivo:
-   1. Variáveis      4. Cabeçalho e navegação
-   2. Base           5. Cartas
-   3. Estrutura      6. Etiquetas de tipo e cores
-   7. Rodapé, responsivo e acessibilidade
-   ========================================================== */
-
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap");
 
 
