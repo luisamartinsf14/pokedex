@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéCards TCG</title>
+
+    <link rel="stylesheet" href="css/global.css">
+</head>
+<body>
+
+
+    <header>
+        <h1>PokéCards TCG</h1>
+        <p>Explore o mundo dos Pokémon!</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Pokémon do tipo Planta</h2>
+
+            <div id="cards" class="cards">
+                <p>Carregando Pokémon...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modelo HTML de cada carta -->
+    <template id="modelo-card">
+
+        <article class="card">
+
+            <h2 class="nome"></h2>
+
+            <img class="imagem" src="" alt="">
+
+            <div class="tipos"></div>
+
+            <p>Altura: <span class="altura"></span> m</p>
+
+            <p>Peso: <span class="peso"></span> kg</p>
+
+            <p>HP: <span class="hp"></span></p>
+
+        </article>
+
+    </template>
+
+    <footer>
+        <p>Projeto Integrador - PokéCards TCG</p>
+    </footer>
+
+<script src="api.js"></script></body>
+</html>
