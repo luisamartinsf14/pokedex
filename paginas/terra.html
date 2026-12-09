@@ -6,14 +6,126 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PokéCards TCG</title>
 
-    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="../global.css">
 </head>
 <body>
 
+    <header>
+        <h1>PokéCards TCG</h1>
+        <p>Explore o universo dos Pokémon!</p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="fogo.html">Fogo</a>
+        <a href="agua.html">Água</a>
+        <a href="terra.html">Terra</a>
+        <a href="planta.html">Planta</a>
+        <a href="../equipe.html">Equipe</a>
+    </nav>
+
+    <main>
+        <h2>Pokémon do Elemento Terra</h2>
+
+        <p id="mensagem">Carregando Pokémon...</p>
+
+        <section class="container-cards" id="container-cards">
+        </section>
+    </main>
+
+    <footer>
+        <p>PokéCards TCG - Projeto desenvolvido pela equipe</p>
+    </footer>
+
+    <script>
+        const container = document.querySelector("#container-cards");
+        const mensagem = document.querySelector("#mensagem");
+
+        async function carregarPokemon() {
+            try {
+                // Busca os Pokémon do tipo Terra
+                const resposta = await fetch(
+                    "https://pokeapi.co/api/v2/type/ground"
+                );
+
+                if (!resposta.ok) {
+                    throw new Error("Erro ao buscar os Pokémon.");
+                }
+
+                const dados = await resposta.json();
+
+                // Seleciona os primeiros 6 Pokémon
+                const listaPokemon = dados.pokemon.slice(0, 6);
+
+                // Busca os detalhes de cada Pokémon
+                const detalhes = await Promise.all(
+                    listaPokemon.map(async (item) => {
+                        const respostaPokemon = await fetch(item.pokemon.url);
+                        return await respostaPokemon.json();
+                    })
+                );
+
+                mensagem.textContent = "";
+
+                // Cria os cards
+                detalhes.forEach((pokemon) => {
+                    const imagem = pokemon.sprites.other[
+                        "official-artwork"
+                    ].front_default;
+
+                    const tipos = pokemon.types
+                        .map(item => item.type.name)
+                        .join(" / ");
+
+                    const card = document.createElement("div");
+                    card.classList.add("card");
+
+                    card.innerHTML = `
+                        <h3>#${String(pokemon.id).padStart(3, "0")}
+                            ${pokemon.name}
+                        </h3>
+
+                        <img src="${imagem}" alt="${pokemon.name}">
+
+                        <span class="tipo">${tipos}</span>
+
+                        <p><strong>Altura:</strong>
+                            ${pokemon.height / 10} m
+                        </p>
+
+                        <p><strong>Peso:</strong>
+                            ${pokemon.weight / 10} kg
+                        </p>
+
+                        <p><strong>HP:</strong>
+                            ${pokemon.stats[0].base_stat}
+                        </p>
+                    `;
+
+                    container.appendChild(card);
+                });
+
+            } catch (erro) {
+                mensagem.textContent =
+                    "Não foi possível carregar os Pokémon. Tente novamente!";
+                console.error(erro);
+            }
+        }
+
+        carregarPokemon();
+    </script>
+
+</body>
 
     <header>
         <h1>PokéCards TCG</h1>
         <p>Explore o mundo dos Pokémon!</p>
+        <a href="./index.html">Home</a>
+        <a href="./paginas/agua.html">Água</a>
+        <a href="./paginas/fogo.html">Fogo</a>  
+        <a href="./paginas/planta.html">Planta</a>
+        <a href="./paginas/terra.html">Terra</a>
+        <a href="./equipe.html">Equipe</a>
     </header>
 
     <main>
