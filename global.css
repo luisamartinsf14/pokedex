@@ -79,7 +79,7 @@ header h1 {
 }
 
 header p {
-    margin: 8px 0 0;
+    margin: 0 0 8px;
     font-weight: 700;
 }
 
@@ -90,7 +90,7 @@ header a {
     color: #fff;
     font-weight: 700;
     text-decoration: none;
-    border: 2px solid rgba(255, 255, 255, 0.6);
+    border: 2px solid rgba(255, 255, 255, .1);
     border-radius: 999px;
     transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
@@ -105,6 +105,13 @@ header a:focus-visible {
 header a:focus-visible {
     outline: 3px solid #fff;
     outline-offset: 2px;
+}
+
+#ativa {
+    color: var(--tinta);
+    background-color: var(--amarelo);
+    border-color: var(--amarelo);
+    box-shadow: 0 0 0 2px var(--tinta);
 }
 
 
@@ -261,30 +268,6 @@ header a:focus-visible {
     border-radius: 50%;
     background-color: var(--cor-tipo, #8fa3bf);
 }
-
-/* Cor de cada tipo. A etiqueta usa a cor do próprio tipo, e a carta
-   usa a cor do PRIMEIRO tipo (:first-child).
-   Para funcionar, o api.js precisa colocar o nome do tipo como classe
-   na etiqueta (veja a explicação que veio junto com este arquivo). */
-.tipo.normal,   .card:has(.tipo:first-child.normal)   { --cor-tipo: #a8a77a; }
-.tipo.fire,     .card:has(.tipo:first-child.fire)     { --cor-tipo: #ee8130; }
-.tipo.water,    .card:has(.tipo:first-child.water)    { --cor-tipo: #6390f0; }
-.tipo.electric, .card:has(.tipo:first-child.electric) { --cor-tipo: #f7d02c; }
-.tipo.grass,    .card:has(.tipo:first-child.grass)    { --cor-tipo: #7ac74c; }
-.tipo.ice,      .card:has(.tipo:first-child.ice)      { --cor-tipo: #96d9d6; }
-.tipo.fighting, .card:has(.tipo:first-child.fighting) { --cor-tipo: #c22e28; }
-.tipo.poison,   .card:has(.tipo:first-child.poison)   { --cor-tipo: #a33ea1; }
-.tipo.ground,   .card:has(.tipo:first-child.ground)   { --cor-tipo: #e2bf65; }
-.tipo.flying,   .card:has(.tipo:first-child.flying)   { --cor-tipo: #a98ff3; }
-.tipo.psychic,  .card:has(.tipo:first-child.psychic)  { --cor-tipo: #f95587; }
-.tipo.bug,      .card:has(.tipo:first-child.bug)      { --cor-tipo: #a6b91a; }
-.tipo.rock,     .card:has(.tipo:first-child.rock)     { --cor-tipo: #b6a136; }
-.tipo.ghost,    .card:has(.tipo:first-child.ghost)    { --cor-tipo: #735797; }
-.tipo.dragon,   .card:has(.tipo:first-child.dragon)   { --cor-tipo: #6f35fc; }
-.tipo.dark,     .card:has(.tipo:first-child.dark)     { --cor-tipo: #705746; }
-.tipo.steel,    .card:has(.tipo:first-child.steel)    { --cor-tipo: #b7b7ce; }
-.tipo.fairy,    .card:has(.tipo:first-child.fairy)    { --cor-tipo: #d685ad; }
-
 
 /* ---------- 7. RODAPÉ E ACESSIBILIDADE ---------- */
 footer {
