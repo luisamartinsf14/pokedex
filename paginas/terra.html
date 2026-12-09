@@ -1,35 +1,31 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>PokéCards TCG - Terra</title>
+    <title>PokéCards TCG</title>
 
     <link rel="stylesheet" href="../global.css">
 
 </head>
-
 <body>
 
     <header>
         <h1>PokéCards TCG</h1>
         <p>Explore o mundo dos Pokémon!</p>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="agua.html">Água</a>
+                <a href="eletrico.html">Elétrico</a>
+                <a href="fogo.html">Fogo</a>  
+                <a href="planta.html">Planta</a>
+                <a href="terra.html">Terra</a>
+                <a href="../equipe.html">Equipe</a>
+            </nav>
     </header>
 
-    <nav>
-        <a href="../index.html">Home</a>
-        <a href="../agua.html">Água</a>
-        <a href="../fogo.html">Fogo</a>
-        <a href="../planta.html">Planta</a>
-        <a href="../terra.html">Terra</a>
-        <a href="../equipe.html">Equipe</a>
-    </nav>
-
     <main>
-
         <section>
             <h2>Pokémon do tipo Terra</h2>
 
@@ -38,27 +34,17 @@
             <div id="container-cards" class="container-cards">
             </div>
         </section>
-
     </main>
 
     <template id="modelo-card">
-
         <article class="card">
-
             <h2 class="nome"></h2>
-
             <img class="imagem" src="" alt="">
-
-            <div class="tipos"></div>
-
-            <p>Altura: <span class="altura"></span> m</p>
-
-            <p>Peso: <span class="peso"></span> kg</p>
-
-            <p>HP: <span class="hp"></span></p>
-
+                <div class="tipos"></div>
+                    <p>Altura: <span class="altura"></span> m</p>
+                    <p>Peso: <span class="peso"></span> kg</p>
+                    <p>HP: <span class="hp"></span></p>
         </article>
-
     </template>
 
     <footer>
