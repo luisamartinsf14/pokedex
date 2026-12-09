@@ -122,7 +122,7 @@ header a:focus-visible {
 .intro-planta,
 .intro-fogo,
 .intro-terra {
-    padding: 90px 16px 20px;
+    padding: 20px 16px 20px;
 
     border: 2px solid var(--tinta);
     border-radius: var(--raio);
