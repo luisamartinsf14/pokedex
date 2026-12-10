@@ -1,5 +1,5 @@
-<!DOCTYPE html <html lang="pt-BR">
-
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +8,6 @@
 
     <link rel="stylesheet" href="../css/global.css">
 </head>
-
 <body>
 
     <header>
@@ -25,26 +24,18 @@
             </nav>
     </header>
 
-
-
     <!-- Modelo HTML de cada carta -->
     <section class="equipe">
         <h2>Nossa equipe</h2>
-
-        <div id="cards-equipe" class="cards-equipe"></div>
-
+        <section id="cards-equipe" class="cards-equipe"></section>
         <template id="modelo-card">
-            <div class="card-equipe">
-
+            <section class="card-equipe">
                 <img class="foto" src="" alt="Foto do membro da equipe">
-
                 <h3 class="nome">GABRIEL</h3>
-
                 <p class="funcao">Desenvolvidor BACKend</p>
-
                 <p class="descricao"></p>
-
-            </div>
+                <p><button type="button" class="meu-botao">GitHub</button></p>
+            </section>
         </template>
     </section>
 
@@ -52,6 +43,7 @@
         <p>Projeto Integrador - PokéCards TCG</p>
     </footer>
 
-    <script src="../js/equipe.js"></script>
+    <script src="../js/equipe.js"></script>  
+  
 </body>
-    </html>
+</html>
