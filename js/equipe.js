@@ -1,4 +1,3 @@
-
 const equipe = [
     {
         nome: "Luisa Martins",
