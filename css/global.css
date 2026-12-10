@@ -165,24 +165,39 @@ header a:focus-visible {
     text-align: center;
     font-weight: 700;
     color: var(--texto-suave);
-    border: 3px dashed #aab7cb;
+    /* border: 3px dashed #aab7cb; */
     border-radius: var(--raio);
-    margin-bottom: 40px;
+    margin-bottom: 20px;
+    background-image: url("../img/pokemonJUNTOS.jpeg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.9;
+    min-height: 290px;
 }
 
 .pokemons > p {
     margin: 0;
 }
 
+.pokemons img {
+  width: 100%;
+  height: auto;
+  display: block; /* Remove um pequeno espaço em branco que fica embaixo da imagem */
+  opacity: 0.8;
+}
+
 .intro-home {
     display: block;
-    padding: 68px 16px;
-    text-align: center;
+    padding: 20px 20px;
+    text-align: justify;
     font-weight: 700;
-    color: var(--texto-suave);
-    border: 3px dashed #aab7cb;
+    color: #000000;
+    /* border: 3px dashed #aab7cb; */
     border-radius: var(--raio);
+    background-color: #ffcd059f;
     margin-bottom: 40px;
+    /* opacity: 0.7; */
+    min-height: 50px;
 }
 
 .section-flex {
