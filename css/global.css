@@ -1,6 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap");
 
-
 /* ---------- 1. VARIÁVEIS ----------
    Mudou uma cor aqui, mudou no site inteiro. */
 :root {
@@ -146,27 +145,42 @@ header a:focus-visible {
     color: var(--texto-fogo-terra)
 }
 
+/* ---------- Página home ---------- */
 
-
-/* Grade: 3 colunas no computador, 2 no tablet, 1 no celular */
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
+.pokemons {
+    display: block;
+    padding: 48px 16px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--texto-suave);
+    border: 3px dashed #aab7cb;
+    border-radius: var(--raio);
+    margin-bottom: 40px;
 }
 
-@media (max-width: 900px) {
-    .cards { grid-template-columns: repeat(2, 1fr); }
+.pokemons > p {
+    margin: 0;
 }
 
-@media (max-width: 600px) {
-    .cards { grid-template-columns: 1fr; }
-    header a { padding: 6px 14px; } /* os 4 links cabem na mesma linha */
+.intro-home {
+    display: block;
+    padding: 68px 16px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--texto-suave);
+    border: 3px dashed #aab7cb;
+    border-radius: var(--raio);
+    margin-bottom: 40px;
 }
 
-/* Enquanto não existe nenhuma carta (carregando ou erro), mostra a
-   mensagem numa caixa centralizada em vez de usar a grade */
-.cards:not(:has(.card)) {
+.section-flex {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.imagem {
+    width: 30%;
     display: block;
     padding: 48px 16px;
     text-align: center;
@@ -176,8 +190,34 @@ header a:focus-visible {
     border-radius: var(--raio);
 }
 
-.cards > p {
-    margin: 0;
+.texto-flex {
+    width: 40%;
+    display: block;
+    padding: 48px 16px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--texto-suave);
+    border: 3px dashed #aab7cb;
+    border-radius: var(--raio);
+}
+
+.texto-final-home {
+    display: block;
+    padding: 48px 16px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--texto-suave);
+    border: 3px dashed #aab7cb;
+    border-radius: var(--raio);
+}
+
+@media (max-width: 900px) {
+    .pokemons { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .pokemons { grid-template-columns: 1fr; }
+    header a { padding: 6px 14px; } /* os 4 links cabem na mesma linha */
 }
 
 /* A carta. Dentro dela há uma grade de 4 colunas para posicionar
@@ -383,6 +423,7 @@ footer p {
 .card-equipe .foto {
     width: 150px;
     height: 150px;
+    min-height: 150px;
     margin-bottom: 14px;
 
     object-fit: cover;
@@ -451,6 +492,32 @@ footer p {
             0 0 0 2px var(--tinta),
             0 10px 18px -8px rgba(29, 36, 51, 0.55);
     }
+}
+
+.button {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+button {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--tinta);
+    background-color: var(--amarelo);
+    border: 2px solid var(--tinta);
+    border-radius: 999px;
+    padding: 6px 14px;
+    transition: transform .3s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    color: var(--amarelo);
+    background-color: var(--vermelho);
+    border-color: var(--tinta);
 }
 
 /* Responsividade */
