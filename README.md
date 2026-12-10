@@ -21,12 +21,11 @@ Criar um site utilizando HTML, CSS e JavaScript para apresentar cartas de Pokém
 ## Estrutura do projeto
 
 ```text
-pokecards-portal/
+pokedex/
 ├── index.html
-├── equipe.html
-├── pages/
-├── css/
-├── js/
+├── pages/   (agua, eletrico, fogo, planta, terra e equipe)
+├── css/     (global.css)
+├── js/      (tipo.js e equipe.js)
 └── img/
 ```
 
@@ -34,10 +33,11 @@ pokecards-portal/
 
 - **RF01:** Mostrar pelo menos 6 Pokémon em cada página elemental.
 - **RF02:** Ter uma página inicial.
-- **RF03:** Ter páginas de Fogo, Água, Terra e Planta.
+- **RF03:** Ter páginas de Fogo, Água, Elétrico, Terra e Planta.
 - **RF04:** Mostrar imagem e nome dos Pokémon.
 - **RF05:** Mostrar informações como tipo, altura e peso.
 - **RF06:** Ter uma página apresentando os integrantes da equipe.
+- **RF07:** Ter, nas páginas de tipos, um botão que carrega mais 6 Pokémon do tipo a cada clique, sem repetir os já exibidos.
 
 ## Requisitos Não Funcionais (RNF)
 
@@ -66,13 +66,6 @@ Adicionar as atividades, os responsáveis e as horas de desenvolvimento.
 
 Adicionar o link do quadro de atividades do GitHub Projects.
 
-## Página inicial
-
-<<<<<<< HEAD
-Descrever como será a página inicial, incluindo o menu, a apresentação do projeto e os links para as páginas dos Pokémon.
-=======
-*Descrever o conteúdo e o layout da página inicial.*
-
 # PokéCards TCG — Documentação do Projeto
 
 ## 1. Sobre o projeto
@@ -100,6 +93,7 @@ Os requisitos funcionais descrevem as funcionalidades que o sistema deverá ofer
 | RF04 | Cada carta deverá apresentar o nome do Pokémon em letras maiúsculas e seu número de identificação (#ID). |
 | RF05 | Cada carta deverá apresentar a imagem oficial do Pokémon, seus tipos, altura e peso. |
 | RF06 | O sistema deverá possuir uma página de equipe com foto, nome, função, atribuições e link do GitHub de cada integrante. |
+| RF07 | Cada página elemental deverá possuir um botão "Carregar mais 6 Pokémon", que exibe mais 6 Pokémon do tipo (sem repetir os já exibidos) a cada clique, mantendo o layout da página. |
 
 ## 3. Requisitos não funcionais (RNF)
 
@@ -126,34 +120,31 @@ As regras de negócio determinam condições que devem ser respeitadas pelo sist
 
 ## 5. Organização do projeto
 
-A estrutura de pastas será organizada da seguinte maneira:
+A estrutura de pastas do projeto é a seguinte:
 
 ```text
-pokecards-portal/
+pokedex/
 │
 ├── index.html
-├── equipe.html
 │
 ├── pages/
-│   ├── fogo.html
 │   ├── agua.html
+│   ├── eletrico.html
+│   ├── fogo.html
+│   ├── planta.html
 │   ├── terra.html
-│   └── planta.html
+│   └── equipe.html
 │
 ├── css/
-│   ├── global.css
-│   ├── cards.css
-│   └── temas.css
+│   └── global.css
 │
 ├── js/
-│   └── api.js
+│   ├── tipo.js      (carrega os cards das páginas de tipos)
+│   └── equipe.js    (monta os cards da equipe)
 │
 └── img/
-    ├── logo.png
-    └── equipe/
 ```
 
 ## 6. Objetivo do sistema
 
 Oferecer uma experiência de navegação simples e intuitiva, permitindo que os usuários conheçam diferentes Pokémon por meio de cartas colecionáveis, com informações obtidas diretamente da PokéAPI.
->>>>>>> 4aef3224b559ee9671639977f7dcff4e529a4791

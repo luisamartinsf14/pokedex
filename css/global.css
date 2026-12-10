@@ -440,15 +440,13 @@ header a:focus-visible {
     background: none;
 }
 
-/* Efeito ao passar o mouse (só em telas com mouse) */
-@media (hover: hover) {
-    .card:hover {
-        transform: translateY(-6px) rotate(-1800deg);
-        box-shadow:
-            0 0 0 2px var(--tinta),
-            0 18px 24px -10px rgba(29, 36, 51, 0.6);
-    }
+.card:hover {
+    transform: translateY(-6px) rotate(-1800deg);
+    box-shadow:
+        0 0 0 2px var(--tinta),
+        0 18px 24px -10px rgba(29, 36, 51, 0.6);
 }
+
 
 /* ---------- 6. ETIQUETAS DE TIPO E CORES ---------- */
 .tipos {
@@ -495,13 +493,6 @@ footer p {
     margin: 0;
 }
 
-/* Quem pediu menos animação no sistema não vê as transições */
-@media (prefers-reduced-motion: reduce) {
-    * { transition: none !important; }
-    .card:hover { transform: none; }
-}
-
-
 /* ---------- 8. CARDS DA EQUIPE ---------- */
 .equipe {
     width: 100%;
@@ -530,16 +521,8 @@ footer p {
 
 .cards-equipe {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 28px;
-}
-
-.card-equipe {
-    grid-column: span 2;
-}
-
-.card-equipe:nth-child(4) {
-    grid-column: 2 / span 2;
 }
 
 /* Card individual */
@@ -619,28 +602,25 @@ footer p {
     color: var(--texto-suave);
 }
 
-/* Efeito ao passar o mouse */
-@media (hover: hover) {
-    .card-equipe:hover {
-        transform: translateY(-3px) rotate(-0.3deg);
-        box-shadow:
-            0 0 0 2px var(--tinta),
-            0 18px 24px -10px rgba(29, 36, 51, 0.6);
-    }
+.card-equipe:hover {
+    transform: translateY(-3px) rotate(-0.3deg);
+    box-shadow:
+        0 0 0 2px var(--tinta),
+        0 18px 24px -10px rgba(29, 36, 51, 0.6);
+}
 
-    .card-equipe .foto:hover {
-        transform: scale(1.08) rotate(-720deg);
-        box-shadow:
-            0 0 0 1px var(--tinta),
-            0 10px 18px -8px rgba(29, 36, 51, 0.55);
-    }
+.card-equipe .foto:hover {
+    transform: scale(1.08) rotate(-720deg);
+    box-shadow:
+        0 0 0 1px var(--tinta),
+        0 10px 18px -8px rgba(29, 36, 51, 0.55);
+}
 
-    .card-equipe .funcao:hover {
-        transform: scale(1.01);
-        box-shadow:
-            0 0 0 2px var(--tinta),
-            0 10px 18px -8px rgba(29, 36, 51, 0.55);
-    }
+.card-equipe .funcao:hover {
+    transform: scale(1.01);
+    box-shadow:
+        0 0 0 2px var(--tinta),
+        0 10px 18px -8px rgba(29, 36, 51, 0.55);
 }
 
 .button {
@@ -669,6 +649,26 @@ button:hover {
     border-color: var(--tinta);
 }
 
+/* Botão "Carregar mais" das páginas de tipos */
+.carregar-mais {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+}
+
+.carregar-mais button {
+    padding: 10px 28px;
+    font-size: 1rem;
+}
+
+button:disabled {
+    cursor: wait;
+    opacity: 0.6;
+    transform: none;
+}
+
+[hidden] { display: none !important; }
+
 /* ---------- Responsividade ---------- */
 @media (max-width: 900px) {
     .cards { grid-template-columns: repeat(2, 1fr); }
@@ -679,14 +679,8 @@ button:hover {
         gap: 20px;
     }
 
-    .elemento {
-        grid-column: span 2;
-    }
-
-    .elemento:nth-child(4) {
-        grid-column: 2 / span 2;
-    }
-    
+    .elemento { grid-column: span 2; } 
+    .elemento:nth-child(4) { grid-column: 2 / span 2; }
     .cards-equipe { grid-template-columns: repeat(2, 1fr); }
 
     header a { 
@@ -697,9 +691,7 @@ button:hover {
 
 @media (max-width: 600px) {
     .cards { grid-template-columns: 1fr; }
-
     header a { padding: 6px 14px; }
-
     .cards-equipe { grid-template-columns: 1fr; }
 
     header a { 
@@ -709,8 +701,63 @@ button:hover {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .card-equipe { transition: none; }
+@media (max-width: 420px) {
+    header a { 
+        padding: 4px 8px;
+        font-size: 8px;
+        margin: 2px;
+    }
 
-    .card-equipe:hover { transform: none; }
+    .elemento { width: 30%; }
+    .elemento h1 { font-size: 16px; }
+    .elemento p { font-size: 10px; }
+
+    .elemento a {
+        display: inline-block;
+        margin: 2px;
+        padding: 4px 10px;
+        font-weight: 500;
+    }
+
+    .img-grupo {
+        width: 100%;
+        height: 400px;
+        padding: 15px 5px;
+        margin-bottom: 40px;
+        font-weight: 500;
+    }
+
+    .botao-link { padding: 5px 10px; }
+}
+
+@media (max-width: 390px) {
+    header a { 
+        padding: 2px 4px;
+        font-size: 6px;
+        margin: 2px;
+    }
+
+    .elementos { gap: 5px; }
+    .elemento h1 { font-size: 14px; }
+    .elemento p { font-size: 8px; }
+
+    .elemento a {
+        display: inline-block;
+        margin: 2px;
+        padding: 2px 5px;
+        font-weight: 500;
+    }
+
+    .img-grupo {
+        width: 100%;
+        height: 300px;
+        padding: 12px 2px;
+        margin-bottom: 40px;
+        font-weight: 500;
+    }
+
+    .botao-link { 
+        padding: 2px 5px;
+        font-size: 10px;
+    }
 }
