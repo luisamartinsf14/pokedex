@@ -1,7 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap");
 
-/* ---------- 1. VARIÁVEIS ----------
-   Mudou uma cor aqui, mudou no site inteiro. */
+/* ---------- 1. VARIÁVEIS ---------- */
 :root {
     --vermelho: #d92d20;
     --amarelo: #ffcb05;
@@ -11,7 +10,6 @@
     --texto-fogo-terra: #e6edf5;
     --raio: 14px;
 }
-
 
 /* ---------- 2. BASE ---------- */
 * {
@@ -28,7 +26,6 @@ body {
     color: var(--tinta);
     background-color: var(--fundo);
 }
-
 
 /* ---------- 3. ESTRUTURA ---------- */
 main {
@@ -115,9 +112,7 @@ header a:focus-visible {
     box-shadow: 0 0 0 2px var(--tinta);
 }
 
-
 /* ---------- 5. CARTAS ---------- */
-
 .intro-agua,
 .intro-eletrico,
 .intro-planta,
@@ -147,7 +142,6 @@ header a:focus-visible {
 }
 
 /* ---------- Página home ---------- */
-
 /* Grade: 3 colunas no computador, 2 no tablet, 1 no celular */
 .cards {
     display: grid;
@@ -306,8 +300,6 @@ header a:focus-visible {
     transition: transform .3s ease;
 }
 
-
-
 .elemento-agua { background-color: rgb(113, 141, 176, .8); }
 .elemento-eletrico { background-color: rgb(242, 225, 94, .8); }
 .elemento-planta { background-color: rgb(113, 176, 124, .8); }
@@ -354,15 +346,6 @@ header a:focus-visible {
 .elemento-fogo:hover { transform: scale(1.03) translateY(-6px) rotate(-.8deg); }
 .elemento-planta:hover { transform: scale(1.03) translateY(-6px) rotate(.8deg); }
 .elemento-terra:hover { transform: scale(1.03) translateY(-6px) rotate(-.8deg); }
-
-@media (max-width: 900px) {
-    .cards { grid-template-columns: repeat(2, 1fr); }
-}
-
-@media (max-width: 600px) {
-    .cards { grid-template-columns: 1fr; }
-    header a { padding: 6px 14px; } /* os 4 links cabem na mesma linha */
-}
 
 /* A carta. Dentro dela há uma grade de 4 colunas para posicionar
    nome + HP no topo e altura + peso embaixo. */
@@ -452,7 +435,6 @@ header a:focus-visible {
     }
 }
 
-
 /* ---------- 6. ETIQUETAS DE TIPO E CORES ---------- */
 .tipos {
     display: flex;
@@ -506,7 +488,6 @@ footer p {
 
 
 /* ---------- 8. CARDS DA EQUIPE ---------- */
-
 .equipe {
     width: 100%;
     max-width: 1040px;
@@ -577,7 +558,8 @@ footer p {
     border-radius: 50%;
 
     background-color: var(--fundo);
-    transition: transform 1s ease, box-shadow 0.2s ease;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 /* Nome */
@@ -615,7 +597,6 @@ footer p {
 }
 
 /* Efeito ao passar o mouse */
-
 @media (hover: hover) {
     .card-equipe:hover {
         transform: translateY(-3px) rotate(-0.3deg);
@@ -665,7 +646,15 @@ button:hover {
     border-color: var(--tinta);
 }
 
-/* Responsividade */
+/* ---------- Responsividade ---------- */
+@media (max-width: 900px) {
+    .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .cards { grid-template-columns: 1fr; }
+    header a { padding: 6px 14px; } /* os 4 links cabem na mesma linha */
+}
 
 @media (max-width: 900px) {
     .cards-equipe {
