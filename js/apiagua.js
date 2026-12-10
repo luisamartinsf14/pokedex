@@ -17,7 +17,7 @@ async function carregarCardsPorTipo(tipo) {
             const respostaPokemon = await fetch(item.pokemon.url);
             const pokemon = await respostaPokemon.json();
 
-            // Copia o modelo do HTML
+            // Copia o modelo do HTMLL
             const card = modelo.content.cloneNode(true);
 
             // Preenche as informações
