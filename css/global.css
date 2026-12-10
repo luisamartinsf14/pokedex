@@ -64,6 +64,7 @@ header {
     color: #fff;
     background-color: var(--vermelho);
     border-bottom: 6px solid var(--tinta);
+    box-shadow: 0 10px 18px -8px rgba(29, 36, 51, 0.55);
 }
 
 /* Título com contorno escuro, no estilo de logo */
@@ -128,7 +129,7 @@ header a:focus-visible {
     border-radius: var(--raio);
 
     background-color: rgb(113, 141, 176, .8);
-    color: var(--texto-suave);
+    color: var(--tinta);
 
     margin-bottom: 40px;
 }
@@ -147,30 +148,56 @@ header a:focus-visible {
 
 /* ---------- Página home ---------- */
 
+/* Grade: 3 colunas no computador, 2 no tablet, 1 no celular */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.cards > p {
+    margin: 0;
+}
+
 .pokemons {
     display: block;
     padding: 48px 16px;
     text-align: center;
     font-weight: 700;
     color: var(--texto-suave);
-    border: 3px dashed #aab7cb;
+    /* border: 3px dashed #aab7cb; */
     border-radius: var(--raio);
-    margin-bottom: 40px;
+    margin-bottom: 20px;
+    background-image: url("../img/pokemonJUNTOS.jpeg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.9;
+    min-height: 290px;
 }
 
 .pokemons > p {
     margin: 0;
 }
 
+.pokemons img {
+  width: 100%;
+  height: auto;
+  display: block; /* Remove um pequeno espaço em branco que fica embaixo da imagem */
+  opacity: 0.8;
+}
+
 .intro-home {
     display: block;
-    padding: 68px 16px;
-    text-align: center;
+    padding: 20px 20px;
+    text-align: justify;
     font-weight: 700;
-    color: var(--texto-suave);
-    border: 3px dashed #aab7cb;
+    color: #000000;
+    /* border: 3px dashed #aab7cb; */
     border-radius: var(--raio);
+    background-color: #ffcd059f;
     margin-bottom: 40px;
+    /* opacity: 0.7; */
+    min-height: 50px;
 }
 
 .section-flex {
@@ -191,7 +218,7 @@ header a:focus-visible {
 }
 
 .texto-flex {
-    width: 40%;
+    width: 60%;
     display: block;
     padding: 48px 16px;
     text-align: center;
@@ -209,14 +236,94 @@ header a:focus-visible {
     color: var(--texto-suave);
     border: 3px dashed #aab7cb;
     border-radius: var(--raio);
+    margin-bottom: 40px;
 }
 
+#saiba-mais {
+    text-align: center;
+    font-size: clamp(2.2rem, 7vw, 3.4rem);
+    font-weight: 900;
+    color: var(--amarelo);
+    text-shadow:
+        -2px -2px 0 var(--tinta), 2px -2px 0 var(--tinta),
+        -2px 2px 0 var(--tinta), 2px 2px 0 var(--tinta),
+        0 5px 0 var(--tinta);
+    margin-bottom: 40px;
+}
+
+.elementos {
+    display: flex;
+    gap: 20px;
+}
+
+.elemento {
+    display: block;
+    padding: 18px 16px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--tinta);
+    border: 2px solid var(--tinta);
+    border-radius: var(--raio);
+    flex: 1;
+    box-shadow: 0 0 14px -5px rgba(29, 36, 51, 0.75);
+    transition: transform .3s ease;
+}
+
+
+
+.elemento-agua { background-color: rgb(113, 141, 176, .8); }
+.elemento-eletrico { background-color: rgb(242, 225, 94, .8); }
+.elemento-planta { background-color: rgb(113, 176, 124, .8); }
+.elemento-fogo { 
+    background-color: rgb(252, 62, 33);
+    color: var(--texto-fogo-terra)
+}
+.elemento-terra { 
+    background-color: rgb(107, 36, 10);
+    color: var(--texto-fogo-terra)
+}
+
+.elemento a {
+    display: inline-block;
+    margin: 4px;
+    padding: 8px 20px;
+    color: var(--tinta);
+    font-weight: 700;
+    text-decoration: none;
+    border: 2px solid rgba(29, 36, 51, .3);
+    background-color: rgb(29, 36, 51, .2);
+    border-radius: 999px;
+    transition: transform .3s ease,background-color 0.2s, color 0.2s, border-color 0.2s;   
+}
+
+.elemento-fogo a,
+.elemento-terra a {
+    color: var(--texto-fogo-terra);
+    border-color: rgba(230, 237, 245, .4);
+    background-color: rgba(230, 237, 245, .2);
+}
+
+.elemento a:hover {
+    transform: scale(1.05);
+}
+
+.elemento h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.elemento-agua:hover { transform: scale(1.03) translateY(-6px) rotate(-.8deg); }
+.elemento-eletrico:hover { transform: scale(1.03) translateY(-6px) rotate(.8deg); }
+.elemento-fogo:hover { transform: scale(1.03) translateY(-6px) rotate(-.8deg); }
+.elemento-planta:hover { transform: scale(1.03) translateY(-6px) rotate(.8deg); }
+.elemento-terra:hover { transform: scale(1.03) translateY(-6px) rotate(-.8deg); }
+
 @media (max-width: 900px) {
-    .pokemons { grid-template-columns: repeat(2, 1fr); }
+    .cards { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 600px) {
-    .pokemons { grid-template-columns: 1fr; }
+    .cards { grid-template-columns: 1fr; }
     header a { padding: 6px 14px; } /* os 4 links cabem na mesma linha */
 }
 
@@ -347,6 +454,7 @@ footer {
     text-align: center;
     color: #cfd6e4;
     background-color: var(--tinta);
+    box-shadow: 0 -10px 18px -8px rgba(29, 36, 51, 0.35);
 }
 
 footer p {

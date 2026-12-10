@@ -29,7 +29,7 @@ const equipe = [
         github: "https://github.com/juugarcia2019"
     },
     {
-        nome: "Victor",
+        nome: "Victor Santos",
         funcao: "Desenvolvedor Back-end auxiliar",
         descricao: "Responsável pelo desenvolvimento do projeto.",
         foto: "../img/fotoVICTOR.jpeg",
