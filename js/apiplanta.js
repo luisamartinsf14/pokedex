@@ -60,7 +60,7 @@ async function carregarCardsPorTipo(tipo) {
     }
 }
 
-// Carrega os Pokémon de terra
+// Carrega os Pokémon de planta 
 carregarCardsPorTipo("grass");
 
 //developers
