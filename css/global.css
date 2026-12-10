@@ -303,6 +303,7 @@ header a:focus-visible {
 }
 
 .elemento {
+    width: 100%;
     display: block;
     padding: 18px 16px;
     text-align: center;
@@ -739,7 +740,7 @@ button:disabled {
 
     .elementos { gap: 5px; }
     .elemento h1 { font-size: 14px; }
-    .elemento p { font-size: 8px; }
+    .elemento p { font-size: 11px; }
 
     .elemento a {
         display: inline-block;
