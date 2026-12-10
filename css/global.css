@@ -568,13 +568,6 @@ footer p {
             0 18px 24px -10px rgba(29, 36, 51, 0.6);
     }
 
-    .card-gabriel .foto:hover {
-        transform: scale(2);
-        width: 250px;
-        height: 261px;
-        border-radius: 20px;
-    }
-
     .card-equipe .foto:hover {
         transform: scale(1.08) rotate(-720deg);
         box-shadow:
